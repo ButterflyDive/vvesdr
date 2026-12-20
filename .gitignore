@@ -1,0 +1,26 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+/node_modules/
+/dist/
+/data/
+/logs/
+/_reverted/
+/.iq-sync/
+*.log
+.DS_Store
+/build/
+/_to_delete/
+/setup-github/
+/_fonttmp/
+# build output of the platform add-ons
+*-addon/bin/
+*-addon/obj/
+# machine-specific files written by the scripts
+scripts/home-server.json
+scripts/start-hidden.vbs
+/replica.json
+
+# personal alert sounds (see sounds/README.md)
+sounds/*.wav
+
+# the demo site's macro data snapshot (built in CI)
+public/demo-data/
